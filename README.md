@@ -19,9 +19,9 @@
 
 ## 👩‍💻 About Me
 
-I'm a Web Developer with **10+ years of experience** in website development, CMS customization, CRM solutions, and business automation.
+I help businesses build, customize, and optimize high-performing websites and eCommerce stores across WordPress, Shopify, BigCommerce, Magento, Zoho, and GoHighLevel (GHL).
 
-I help businesses build modern, responsive, and user-friendly websites while streamlining their business processes through CRM integrations and automation.
+Whether you need a business website, an online store, CRM integration, automation, or ongoing maintenance, I deliver reliable, scalable solutions tailored to your goals. My focus is on clean design, responsive development, fast performance, and seamless user experience.
 
 - 🌐 WordPress & WooCommerce Development
 - 🛍️ Shopify Store Design & Development
