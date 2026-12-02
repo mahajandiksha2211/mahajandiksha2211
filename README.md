@@ -19,9 +19,9 @@
 
 ## 👩‍💻 About Me
 
-I help businesses build, customize, and optimize high-performing websites and eCommerce stores across WordPress, Shopify, BigCommerce, Magento, Zoho, and GoHighLevel (GHL).
+I'm a Web Development and Automation Specialist with 10+ years of experience delivering scalable, high-performing websites and digital solutions. I specialize in WordPress, Shopify, WooCommerce, CRM platforms, and business process automation.
 
-Whether you need a business website, an online store, CRM integration, automation, or ongoing maintenance, I deliver reliable, scalable solutions tailored to your goals. My focus is on clean design, responsive development, fast performance, and seamless user experience.
+I work with businesses to create seamless digital experiences, develop tailored web solutions, integrate powerful CRM systems, and automate workflows that improve efficiency and support business growth.
 
 - 🌐 WordPress & WooCommerce Development
 - 🛍️ Shopify Store Design & Development
