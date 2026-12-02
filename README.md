@@ -19,9 +19,11 @@
 
 ## 👩‍💻 About Me
 
-I'm a Web Development and Automation Specialist with 10+ years of experience delivering scalable, high-performing websites and digital solutions. I specialize in WordPress, Shopify, WooCommerce, CRM platforms, and business process automation.
+I'm a Web Developer with **10+ years of experience** in website development, CMS customization, CRM solutions, and business automation.
 
-I work with businesses to create seamless digital experiences, develop tailored web solutions, integrate powerful CRM systems, and automate workflows that improve efficiency and support business growth.
+With 10+ years of experience in web development, I have worked on building, customizing, and optimizing websites and eCommerce platforms that support business goals.
+
+My work spans WordPress, Shopify, WooCommerce, CRM platforms, and workflow automation using tools like GoHighLevel, n8n, Zapier, and Make. I enjoy turning ideas into practical digital solutions, creating smooth user experiences, and helping businesses simplify their day-to-day operations through technology.
 
 - 🌐 WordPress & WooCommerce Development
 - 🛍️ Shopify Store Design & Development
