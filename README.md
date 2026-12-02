@@ -89,6 +89,62 @@ My work spans WordPress, Shopify, WooCommerce, CRM platforms, and workflow autom
 ---
 
 
+## 🔥 Featured Projects
+
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>What it does</th>
+      <th>Technology Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        🛍️ <a href="https://panlinaku.com/">Panlinaku</a>
+      </td>
+      <td>
+        Shopify eCommerce store featuring bamboo and organic cotton towels, with a focus on clean design and user experience.
+      </td>
+      <td>Shopify, Liquid, HTML, CSS, JavaScript</td>
+    </tr>
+    <tr>
+      <td>
+        🌐 <a href="https://gillinghamstorage.co.uk/">Gillingham Storage</a>
+      </td>
+      <td>
+        Professional website design focused on presenting storage services with a clean, simple, and user-friendly layout.
+      </td>
+      <td>WordPress, HTML, CSS, JavaScript</td>
+    </tr>
+    <tr>
+      <td>⚙️<a href="https://wellserra.com/"> WellSerra – Wellness & E-commerce Website</td>
+      <td>
+Designed and developed a modern, clean, and conversion-focused e-commerce website for WellSerra, a wellness and personal care brand specializing in science-led, nature-inspired hair and skincare products.
+      </td>
+      <td>Woocommerce, HTML, CSS, JavaScript</td>
+    </tr>
+    <tr>
+      <td>🛒<a href="https://aoaprints.com/">Custom WooCommerce Canvas Printing & Personalized Wall Art Store</td>
+      <td>
+website allows customers to create and order customized canvas prints, acrylic prints, landscape prints, panoramic artwork, split-panel canvas designs, and personalized wall décor products.      </td>
+      <td>WordPress, WooCommerce, Theme Customization,Payment gateway</td>
+    </tr>
+    <tr>
+      <td>💻 <a href="https://artistprintstudio.co.uk/">Dynamic Print Size Pricing System</td>
+      <td>
+        Developed a custom WooCommerce printing solution for an online print studio where pricing dynamically changes based on selected print size and paper type.
+      </td>
+      <td>Custom price calculation functions, Variation-based pricing structure, PHP,  File upload integration for artwork submission
+, WooCommerce custom product logic</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+
 
 ## 🤝 Let's Connect
 
